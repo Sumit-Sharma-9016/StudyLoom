@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+* {
+  font-family: "Outfit";
+}
+body {
+  background-color: #121212;
+  color: white;
+}
+
+.title {
+  font-family: "Bebas Neue";
+}
+
+a.active {
+  background-color: #404040;
+}
+
+.scrollable-container::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #505050;
+}
+
+.search-box {
+  animation: CommingDown 0.2s ease-in-out
+}
+
+@keyframes CommingDown {
+  from {
+    top: -50px;
+    opacity: 0.9;
+  }
+  to {
+    top: 4vh;
+    opacity: 1;
+  }
+}
+
+/* COLOR SCHEME
+
+#121212
+
+#E0E0E0
+
+#B0B0B0
+
+#444444
+
+#888888 
+
+*/
+
+
+/* temperory css for chatbox */
+
+.chat-box .incoming {
+  background-color: #303030;
+  border-bottom-left-radius: 0px;
+}
+
+.chat-box .outgoing {
+  align-self: flex-end;
+  background-color: #353535;
+  border-bottom-right-radius: 0px;
+}
+
+.chat-box li {
+  list-style-type: none;
+  font-size: 0.96rem;
+  padding: 5px 10px;
+  margin: 5px 5px;
+  width: fit-content;
+  max-width: 90%;
+  border-radius: 10px;
+}
+
+.chat-box {
+  height: calc(100% - 16vh);
+  flex-grow: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 5px;
+}
